@@ -10,7 +10,7 @@ yanked = "deny"
 
 [licenses]
 version = 2
-# The crate ships under MIT and vendors C sources, so a permissive-only policy
+# The crate ships under Apache-2.0 and vendors C sources, so a permissive-only policy
 # keeps any future dependency from silently adding copyleft obligations.
 allow = [
     "MIT",

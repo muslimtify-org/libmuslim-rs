@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.2] - 2026-12-15
+
+### Fixed
+
+- The crate's `license` field now reads `Apache-2.0`, matching the `LICENSE` file and the vendored libmuslim C sources. Versions 0.2.0 to 0.3.1 were published with `license = "MIT"` by mistake. Their code is unchanged and is distributed under Apache-2.0.
+
+### Changed
+
+- `homepage` points to https://www.muslimtify.org.
+
 ## [0.3.1] - 2026-08-23
 
 > **This release is breaking, despite the patch version.** `PrayerTimes` no
@@ -160,7 +170,8 @@ Initial release.
   read by the C calculation, and `Standard` is its only value. No midnight or
   qiyam time is returned, because `struct PrayerTimes` has no field for one.
 
-[Unreleased]: https://github.com/muslimtify-org/libmuslim-rs/compare/v0.3.1...HEAD
+[Unreleased]: https://github.com/muslimtify-org/libmuslim-rs/compare/v0.3.2...HEAD
+[0.3.2]: https://github.com/muslimtify-org/libmuslim-rs/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/muslimtify-org/libmuslim-rs/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/muslimtify-org/libmuslim-rs/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/muslimtify-org/libmuslim-rs/compare/v0.1.0...v0.2.0

@@ -1,6 +1,6 @@
 [package]
 name = "libmuslim-rs"
-version = "0.3.1"
+version = "0.3.2"
 edition = "2024"
 rust-version = "1.85"
 description = "Rust binding for libmuslim, a collection of useful Muslim tools and utilities"
@@ -8,7 +8,7 @@ documentation = "https://docs.rs/libmuslim-rs"
 homepage = "https://www.muslimtify.org"
 repository = "https://github.com/muslimtify-org/libmuslim-rs"
 readme = "README.md"
-license = "MIT"
+license = "Apache-2.0"
 keywords = ["islam", "prayer-times", "muslim", "salah", "astronomy"]
 categories = ["api-bindings", "external-ffi-bindings", "date-and-time", "science"]
 

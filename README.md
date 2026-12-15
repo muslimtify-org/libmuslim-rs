@@ -4,7 +4,7 @@
 [![crates.io](https://img.shields.io/crates/v/libmuslim-rs.svg)](https://crates.io/crates/libmuslim-rs)
 [![docs.rs](https://docs.rs/libmuslim-rs/badge.svg)](https://docs.rs/libmuslim-rs)
 [![MSRV](https://img.shields.io/badge/MSRV-1.85-blue)](https://releases.rs)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 Libmuslim-rs provides safe, idiomatic Rust bindings for
 [libmuslim](https://github.com/muslimtify-org/libmuslim), a collection of
@@ -23,7 +23,7 @@ Add this to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-libmuslim-rs = "0.3.1"
+libmuslim-rs = "0.3.2"
 ```
 
 or run this command in your terminal:
@@ -142,4 +142,4 @@ Release. Publishing to crates.io stays manual — see
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details
+This project is licensed under the Apache License 2.0. See the [LICENSE](LICENSE) file for details.
